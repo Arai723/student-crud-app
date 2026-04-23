@@ -2,7 +2,7 @@
 // ===== Database Config =====
 $host = "127.0.0.1";
 $user = "root";
-$pass = "root1234";
+$pass = "";
 $db   = "student_db";
 
 // ===== Connect Database =====
